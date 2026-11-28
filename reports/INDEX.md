@@ -2,6 +2,7 @@
 
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-11-28 | Ant Group Releases LingSante-3.1-flash, GGUF LLM Models with | [Raporu Oku](reports/2026/11/2026-11-28-daily-brief.md) |
 | 2026-11-26 | [ArXiv] Mixture-of-Loops Transformer, [ArXiv] Diverse Altern | [Raporu Oku](reports/2026/11/2026-11-26-daily-brief.md) |
 | 2026-11-19 | Google DeepMind Releases Gemini 4 Neon, New LoRA Adapter Lif | [Raporu Oku](reports/2026/11/2026-11-19-daily-brief.md) |
 | 2026-11-17 | [ArXiv] Latent Lattice Language Models, [ArXiv] ViRA | [Raporu Oku](reports/2026/11/2026-11-17-daily-brief.md) |
