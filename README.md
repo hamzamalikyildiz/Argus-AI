@@ -154,6 +154,7 @@ python main.py --date 2026-10-19 --lang tr
 <!-- RECENT_REPORTS_START -->
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-11-30 | Granite Embedding Vision R2, Amazon launches AI-native Docs, | [Raporu Oku](reports/2026/11/2026-11-30-daily-brief.md) |
 | 2026-11-29 | LlamaIndex Releases OCRia-nano-1 | [Raporu Oku](reports/2026/11/2026-11-29-daily-brief.md) |
 | 2026-11-28 | Ant Group Releases LingSante-3.1-flash, GGUF LLM Models with | [Raporu Oku](reports/2026/11/2026-11-28-daily-brief.md) |
 | 2026-11-26 | [ArXiv] Mixture-of-Loops Transformer, [ArXiv] Diverse Altern | [Raporu Oku](reports/2026/11/2026-11-26-daily-brief.md) |
@@ -163,7 +164,6 @@ python main.py --date 2026-10-19 --lang tr
 | 2026-11-15 | Cmpnd Releases dspy-wsp | [Raporu Oku](reports/2026/11/2026-11-15-daily-brief.md) |
 | 2026-11-14 | llama.cpp v1.0.0, Perplexity Releases Decider v1.3 | [Raporu Oku](reports/2026/11/2026-11-14-daily-brief.md) |
 | 2026-11-12 | Google DeepMind Releases AlphaGenome 2 for Cell-Type-Specifi | [Raporu Oku](reports/2026/11/2026-11-12-daily-brief.md) |
-| 2026-11-11 | Anthropic Launches Claude Fable 5.2 and Mythos 5.2, MBZUAI’s | [Raporu Oku](reports/2026/11/2026-11-11-daily-brief.md) |
 
 [Tüm Arşivi Gör (reports/INDEX.md)](reports/INDEX.md)
 <!-- RECENT_REPORTS_END -->
