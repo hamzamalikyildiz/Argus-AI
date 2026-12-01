@@ -2,6 +2,7 @@
 
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-12-01 | Introducing DR Tulu 2, Mistral AI Releases Mistral Multimoda | [Raporu Oku](reports/2026/12/2026-12-01-daily-brief.md) |
 | 2026-11-30 | Granite Embedding Vision R2, Amazon launches AI-native Docs, | [Raporu Oku](reports/2026/11/2026-11-30-daily-brief.md) |
 | 2026-11-29 | LlamaIndex Releases OCRia-nano-1 | [Raporu Oku](reports/2026/11/2026-11-29-daily-brief.md) |
 | 2026-11-28 | Ant Group Releases LingSante-3.1-flash, GGUF LLM Models with | [Raporu Oku](reports/2026/11/2026-11-28-daily-brief.md) |
