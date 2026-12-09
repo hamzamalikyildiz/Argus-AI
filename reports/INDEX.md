@@ -2,6 +2,7 @@
 
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-12-09 | Google Releases Gemini 4 Live and Live Translate With 0.39s  | [Raporu Oku](reports/2026/12/2026-12-09-daily-brief.md) |
 | 2026-12-06 | Plato's Key-a rotation and a global scale let an LLM use oth | [Raporu Oku](reports/2026/12/2026-12-06-daily-brief.md) |
 | 2026-12-05 | Mistral AI, Araç Çarpışma Simülasyonları İçin 1.5B Parametre | [Raporu Oku](reports/2026/12/2026-12-05-daily-brief.md) |
 | 2026-12-04 | Welcome Qwen 4, Molmo 3 | [Raporu Oku](reports/2026/12/2026-12-04-daily-brief.md) |
