@@ -154,6 +154,7 @@ python main.py --date 2026-10-19 --lang tr
 <!-- RECENT_REPORTS_START -->
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-12-10 | MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM | [Raporu Oku](reports/2026/12/2026-12-10-daily-brief.md) |
 | 2026-12-09 | Google Releases Gemini 4 Live and Live Translate With 0.39s  | [Raporu Oku](reports/2026/12/2026-12-09-daily-brief.md) |
 | 2026-12-06 | Plato's Key-a rotation and a global scale let an LLM use oth | [Raporu Oku](reports/2026/12/2026-12-06-daily-brief.md) |
 | 2026-12-05 | Mistral AI, Araç Çarpışma Simülasyonları İçin 1.5B Parametre | [Raporu Oku](reports/2026/12/2026-12-05-daily-brief.md) |
@@ -163,7 +164,6 @@ python main.py --date 2026-10-19 --lang tr
 | 2026-11-29 | LlamaIndex Releases OCRia-nano-1 | [Raporu Oku](reports/2026/11/2026-11-29-daily-brief.md) |
 | 2026-11-28 | Ant Group Releases LingSante-3.1-flash, GGUF LLM Models with | [Raporu Oku](reports/2026/11/2026-11-28-daily-brief.md) |
 | 2026-11-26 | [ArXiv] Mixture-of-Loops Transformer, [ArXiv] Diverse Altern | [Raporu Oku](reports/2026/11/2026-11-26-daily-brief.md) |
-| 2026-11-19 | Google DeepMind Releases Gemini 4 Neon, New LoRA Adapter Lif | [Raporu Oku](reports/2026/11/2026-11-19-daily-brief.md) |
 
 [Tüm Arşivi Gör (reports/INDEX.md)](reports/INDEX.md)
 <!-- RECENT_REPORTS_END -->
