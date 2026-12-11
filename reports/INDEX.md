@@ -2,6 +2,7 @@
 
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-12-11 | Zyphra, Kendi Kendini Speküle Eden ZAYA1.5-8B-Diffusion Mode | [Raporu Oku](reports/2026/12/2026-12-11-daily-brief.md) |
 | 2026-12-10 | MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM | [Raporu Oku](reports/2026/12/2026-12-10-daily-brief.md) |
 | 2026-12-09 | Google Releases Gemini 4 Live and Live Translate With 0.39s  | [Raporu Oku](reports/2026/12/2026-12-09-daily-brief.md) |
 | 2026-12-06 | Plato's Key-a rotation and a global scale let an LLM use oth | [Raporu Oku](reports/2026/12/2026-12-06-daily-brief.md) |
