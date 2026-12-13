@@ -2,6 +2,7 @@
 
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-12-13 | OpenAI Releases GPT-6.3 Astra, Google DeepMind, AlphaFold Ki | [Raporu Oku](reports/2026/12/2026-12-13-daily-brief.md) |
 | 2026-12-12 | Thinking Machines, 26.4B Parametreli Döngülü MoE Modeli Inkl | [Raporu Oku](reports/2026/12/2026-12-12-daily-brief.md) |
 | 2026-12-11 | Zyphra, Kendi Kendini Speküle Eden ZAYA1.5-8B-Diffusion Mode | [Raporu Oku](reports/2026/12/2026-12-11-daily-brief.md) |
 | 2026-12-10 | MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM | [Raporu Oku](reports/2026/12/2026-12-10-daily-brief.md) |
