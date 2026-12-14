@@ -154,6 +154,7 @@ python main.py --date 2026-10-19 --lang tr
 <!-- RECENT_REPORTS_START -->
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-12-14 | DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool | [Raporu Oku](reports/2026/12/2026-12-14-daily-brief.md) |
 | 2026-12-13 | OpenAI Releases GPT-6.3 Astra, Google DeepMind, AlphaFold Ki | [Raporu Oku](reports/2026/12/2026-12-13-daily-brief.md) |
 | 2026-12-12 | Thinking Machines, 26.4B Parametreli Döngülü MoE Modeli Inkl | [Raporu Oku](reports/2026/12/2026-12-12-daily-brief.md) |
 | 2026-12-11 | Zyphra, Kendi Kendini Speküle Eden ZAYA1.5-8B-Diffusion Mode | [Raporu Oku](reports/2026/12/2026-12-11-daily-brief.md) |
@@ -163,7 +164,6 @@ python main.py --date 2026-10-19 --lang tr
 | 2026-12-05 | Mistral AI, Araç Çarpışma Simülasyonları İçin 1.5B Parametre | [Raporu Oku](reports/2026/12/2026-12-05-daily-brief.md) |
 | 2026-12-04 | Welcome Qwen 4, Molmo 3 | [Raporu Oku](reports/2026/12/2026-12-04-daily-brief.md) |
 | 2026-12-01 | Introducing DR Tulu 2, Mistral AI Releases Mistral Multimoda | [Raporu Oku](reports/2026/12/2026-12-01-daily-brief.md) |
-| 2026-11-30 | Granite Embedding Vision R2, Amazon launches AI-native Docs, | [Raporu Oku](reports/2026/11/2026-11-30-daily-brief.md) |
 
 [Tüm Arşivi Gör (reports/INDEX.md)](reports/INDEX.md)
 <!-- RECENT_REPORTS_END -->
