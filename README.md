@@ -154,6 +154,7 @@ python main.py --date 2026-10-19 --lang tr
 <!-- RECENT_REPORTS_START -->
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-12-17 | [ArXiv] Sampling a Language Model by Perturbing Its Weights, | [Raporu Oku](reports/2026/12/2026-12-17-daily-brief.md) |
 | 2026-12-16 | [ArXiv] PokeBot, [ArXiv] Theta | [Raporu Oku](reports/2026/12/2026-12-16-daily-brief.md) |
 | 2026-12-14 | DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool | [Raporu Oku](reports/2026/12/2026-12-14-daily-brief.md) |
 | 2026-12-13 | OpenAI Releases GPT-6.3 Astra, Google DeepMind, AlphaFold Ki | [Raporu Oku](reports/2026/12/2026-12-13-daily-brief.md) |
@@ -163,7 +164,6 @@ python main.py --date 2026-10-19 --lang tr
 | 2026-12-09 | Google Releases Gemini 4 Live and Live Translate With 0.39s  | [Raporu Oku](reports/2026/12/2026-12-09-daily-brief.md) |
 | 2026-12-06 | Plato's Key-a rotation and a global scale let an LLM use oth | [Raporu Oku](reports/2026/12/2026-12-06-daily-brief.md) |
 | 2026-12-05 | Mistral AI, Araç Çarpışma Simülasyonları İçin 1.5B Parametre | [Raporu Oku](reports/2026/12/2026-12-05-daily-brief.md) |
-| 2026-12-04 | Welcome Qwen 4, Molmo 3 | [Raporu Oku](reports/2026/12/2026-12-04-daily-brief.md) |
 
 [Tüm Arşivi Gör (reports/INDEX.md)](reports/INDEX.md)
 <!-- RECENT_REPORTS_END -->

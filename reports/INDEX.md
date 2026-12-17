@@ -2,6 +2,7 @@
 
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-12-17 | [ArXiv] Sampling a Language Model by Perturbing Its Weights, | [Raporu Oku](reports/2026/12/2026-12-17-daily-brief.md) |
 | 2026-12-16 | [ArXiv] PokeBot, [ArXiv] Theta | [Raporu Oku](reports/2026/12/2026-12-16-daily-brief.md) |
 | 2026-12-14 | DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool | [Raporu Oku](reports/2026/12/2026-12-14-daily-brief.md) |
 | 2026-12-13 | OpenAI Releases GPT-6.3 Astra, Google DeepMind, AlphaFold Ki | [Raporu Oku](reports/2026/12/2026-12-13-daily-brief.md) |
