@@ -154,6 +154,7 @@ python main.py --date 2026-10-19 --lang tr
 <!-- RECENT_REPORTS_START -->
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-12-19 | Ayrık Difüzyon Modellerinde Bağımsız Örnekleme Sorununa Çözü | [Raporu Oku](reports/2026/12/2026-12-19-daily-brief.md) |
 | 2026-12-18 | Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE | [Raporu Oku](reports/2026/12/2026-12-18-daily-brief.md) |
 | 2026-12-17 | [ArXiv] Sampling a Language Model by Perturbing Its Weights, | [Raporu Oku](reports/2026/12/2026-12-17-daily-brief.md) |
 | 2026-12-16 | [ArXiv] PokeBot, [ArXiv] Theta | [Raporu Oku](reports/2026/12/2026-12-16-daily-brief.md) |
@@ -163,7 +164,6 @@ python main.py --date 2026-10-19 --lang tr
 | 2026-12-11 | Zyphra, Kendi Kendini Speküle Eden ZAYA1.5-8B-Diffusion Mode | [Raporu Oku](reports/2026/12/2026-12-11-daily-brief.md) |
 | 2026-12-10 | MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM | [Raporu Oku](reports/2026/12/2026-12-10-daily-brief.md) |
 | 2026-12-09 | Google Releases Gemini 4 Live and Live Translate With 0.39s  | [Raporu Oku](reports/2026/12/2026-12-09-daily-brief.md) |
-| 2026-12-06 | Plato's Key-a rotation and a global scale let an LLM use oth | [Raporu Oku](reports/2026/12/2026-12-06-daily-brief.md) |
 
 [Tüm Arşivi Gör (reports/INDEX.md)](reports/INDEX.md)
 <!-- RECENT_REPORTS_END -->
