@@ -2,6 +2,7 @@
 
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-12-20 | Google Research'ten Model Specializer, Inworld Realtime STT- | [Raporu Oku](reports/2026/12/2026-12-20-daily-brief.md) |
 | 2026-12-19 | Ayrık Difüzyon Modellerinde Bağımsız Örnekleme Sorununa Çözü | [Raporu Oku](reports/2026/12/2026-12-19-daily-brief.md) |
 | 2026-12-18 | Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE | [Raporu Oku](reports/2026/12/2026-12-18-daily-brief.md) |
 | 2026-12-17 | [ArXiv] Sampling a Language Model by Perturbing Its Weights, | [Raporu Oku](reports/2026/12/2026-12-17-daily-brief.md) |
