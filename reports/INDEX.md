@@ -2,6 +2,7 @@
 
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-12-23 | [ArXiv] PurpAgent, [ArXiv] Certainly Rational? What LLM Unce | [Raporu Oku](reports/2026/12/2026-12-23-daily-brief.md) |
 | 2026-12-21 | Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Age | [Raporu Oku](reports/2026/12/2026-12-21-daily-brief.md) |
 | 2026-12-20 | Google Research'ten Model Specializer, Inworld Realtime STT- | [Raporu Oku](reports/2026/12/2026-12-20-daily-brief.md) |
 | 2026-12-19 | Ayrık Difüzyon Modellerinde Bağımsız Örnekleme Sorununa Çözü | [Raporu Oku](reports/2026/12/2026-12-19-daily-brief.md) |
