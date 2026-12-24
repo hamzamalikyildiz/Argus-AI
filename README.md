@@ -154,6 +154,7 @@ python main.py --date 2026-10-19 --lang tr
 <!-- RECENT_REPORTS_START -->
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-12-24 | Google Releases Gemini Helium, OpenAI Releases GPT-6.2 Cyber | [Raporu Oku](reports/2026/12/2026-12-24-daily-brief.md) |
 | 2026-12-23 | [ArXiv] PurpAgent, [ArXiv] Certainly Rational? What LLM Unce | [Raporu Oku](reports/2026/12/2026-12-23-daily-brief.md) |
 | 2026-12-21 | Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Age | [Raporu Oku](reports/2026/12/2026-12-21-daily-brief.md) |
 | 2026-12-20 | Google Research'ten Model Specializer, Inworld Realtime STT- | [Raporu Oku](reports/2026/12/2026-12-20-daily-brief.md) |
@@ -163,7 +164,6 @@ python main.py --date 2026-10-19 --lang tr
 | 2026-12-16 | [ArXiv] PokeBot, [ArXiv] Theta | [Raporu Oku](reports/2026/12/2026-12-16-daily-brief.md) |
 | 2026-12-14 | DeepSeek-V4.1-Flash-1214 Adds Computer Use and Parallel Tool | [Raporu Oku](reports/2026/12/2026-12-14-daily-brief.md) |
 | 2026-12-13 | OpenAI Releases GPT-6.3 Astra, Google DeepMind, AlphaFold Ki | [Raporu Oku](reports/2026/12/2026-12-13-daily-brief.md) |
-| 2026-12-12 | Thinking Machines, 26.4B Parametreli Döngülü MoE Modeli Inkl | [Raporu Oku](reports/2026/12/2026-12-12-daily-brief.md) |
 
 [Tüm Arşivi Gör (reports/INDEX.md)](reports/INDEX.md)
 <!-- RECENT_REPORTS_END -->
