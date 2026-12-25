@@ -2,6 +2,7 @@
 
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-12-25 | Kontrollü Deneylerde Dünya Eylem Modelleri (WAM), Görsel-Dil | [Raporu Oku](reports/2026/12/2026-12-25-daily-brief.md) |
 | 2026-12-24 | Google Releases Gemini Helium, OpenAI Releases GPT-6.2 Cyber | [Raporu Oku](reports/2026/12/2026-12-24-daily-brief.md) |
 | 2026-12-23 | [ArXiv] PurpAgent, [ArXiv] Certainly Rational? What LLM Unce | [Raporu Oku](reports/2026/12/2026-12-23-daily-brief.md) |
 | 2026-12-21 | Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Age | [Raporu Oku](reports/2026/12/2026-12-21-daily-brief.md) |
