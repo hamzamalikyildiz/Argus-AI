@@ -154,6 +154,7 @@ python main.py --date 2026-10-19 --lang tr
 <!-- RECENT_REPORTS_START -->
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-12-28 | Trump warns Republicans that chip export bill would make att | [Raporu Oku](reports/2026/12/2026-12-28-daily-brief.md) |
 | 2026-12-26 | Kontrollü Deneylerde Dünya Eylem Modelleri (WAM), Görsel-Dil | [Raporu Oku](reports/2026/12/2026-12-26-daily-brief.md) |
 | 2026-12-25 | Kontrollü Deneylerde Dünya Eylem Modelleri (WAM), Görsel-Dil | [Raporu Oku](reports/2026/12/2026-12-25-daily-brief.md) |
 | 2026-12-24 | Google Releases Gemini Helium, OpenAI Releases GPT-6.2 Cyber | [Raporu Oku](reports/2026/12/2026-12-24-daily-brief.md) |
@@ -163,7 +164,6 @@ python main.py --date 2026-10-19 --lang tr
 | 2026-12-19 | Ayrık Difüzyon Modellerinde Bağımsız Örnekleme Sorununa Çözü | [Raporu Oku](reports/2026/12/2026-12-19-daily-brief.md) |
 | 2026-12-18 | Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE | [Raporu Oku](reports/2026/12/2026-12-18-daily-brief.md) |
 | 2026-12-17 | [ArXiv] Sampling a Language Model by Perturbing Its Weights, | [Raporu Oku](reports/2026/12/2026-12-17-daily-brief.md) |
-| 2026-12-16 | [ArXiv] PokeBot, [ArXiv] Theta | [Raporu Oku](reports/2026/12/2026-12-16-daily-brief.md) |
 
 [Tüm Arşivi Gör (reports/INDEX.md)](reports/INDEX.md)
 <!-- RECENT_REPORTS_END -->
