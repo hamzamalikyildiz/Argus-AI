@@ -2,6 +2,7 @@
 
 | Tarih | Başlık / Odak Noktası | Rapor Linki |
 |:---:|:---|:---:|
+| 2026-12-29 | Pekiştirmeli Öğrenmenin Şifresi Çözüldü, [ArXiv] Molecular D | [Raporu Oku](reports/2026/12/2026-12-29-daily-brief.md) |
 | 2026-12-28 | Trump warns Republicans that chip export bill would make att | [Raporu Oku](reports/2026/12/2026-12-28-daily-brief.md) |
 | 2026-12-26 | Kontrollü Deneylerde Dünya Eylem Modelleri (WAM), Görsel-Dil | [Raporu Oku](reports/2026/12/2026-12-26-daily-brief.md) |
 | 2026-12-25 | Kontrollü Deneylerde Dünya Eylem Modelleri (WAM), Görsel-Dil | [Raporu Oku](reports/2026/12/2026-12-25-daily-brief.md) |
